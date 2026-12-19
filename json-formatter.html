@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>JSON Formatter & Validator – Beautify, Minify and Validate JSON Online | DigitalToolVault</title>
+<meta name="description" content="Free online JSON Formatter and Validator. Beautify, minify and validate JSON data with clear error messages. Runs in your browser, so your data stays private."/>
+<meta name="keywords" content="JSON formatter, JSON validator, JSON beautifier, JSON minify, format JSON online, JSON pretty print, validate JSON, JSON viewer"/>
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large"/>
+<link rel="canonical" href="https://www.digitaltoolvault.com/json-formatter.html"/>
+<meta property="og:title" content="JSON Formatter & Validator – Beautify, Minify and Validate JSON Online | DigitalToolVault"/>
+<meta property="og:description" content="Free online JSON Formatter and Validator. Beautify, minify and validate JSON data with clear error messages. Runs in your browser, so your data stays private."/>
+<meta property="og:url" content="https://www.digitaltoolvault.com/json-formatter.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://www.digitaltoolvault.com/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="JSON Formatter & Validator – Beautify, Minify and Validate JSON Online | DigitalToolVault"/>
+<meta name="twitter:description" content="Free online JSON Formatter and Validator. Beautify, minify and validate JSON data with clear error messages. Runs in your browser, so your data stays private."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f9fafb;--card-bg:#ffffff;--primary:#37474f;--accent:#ff5722;--text:#1a1a2e;--muted:#6b7280;--border:#37474f;--font-body:'Inter',sans-serif;--font-mono:'JetBrains Mono',monospace}
+body{font-family:var(--font-body);background:var(--bg);background-image:radial-gradient(#d1d5db 1.5px,transparent 1.5px);background-size:30px 30px;color:var(--text);min-height:100vh}
+nav{position:sticky;top:0;z-index:100;background:var(--primary);padding:0 24px;height:56px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.nav-logo{font-family:var(--font-mono);font-weight:700;font-size:1.1rem;color:#fff;text-decoration:none}
+.nav-logo span{color:var(--accent)}
+.nav-back{font-family:var(--font-mono);font-size:.8rem;color:#cfd8dc;text-decoration:none;letter-spacing:1px}
+.nav-back:hover{color:var(--accent)}
+.pw{max-width:900px;margin:0 auto;padding:0 20px 80px}
+.th{text-align:center;padding:52px 0 36px}
+.tt{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.th h1{font-family:var(--font-mono);font-size:clamp(1.5rem,4vw,2.2rem);font-weight:700;color:var(--primary);margin-bottom:10px;line-height:1.25}
+.th p{font-size:.97rem;color:var(--muted);line-height:1.8;max-width:580px;margin:0 auto}
+.tc{background:var(--card-bg);border:2px solid var(--border);box-shadow:15px 15px 0 var(--border);border-radius:4px;padding:36px 40px;margin-bottom:32px}
+.tc input,.tc select,.tc textarea{width:100%;padding:11px 14px;font-family:var(--font-body);font-size:.93rem;color:var(--text);background:#f9fafb;border:2px solid #d1d5db;border-radius:4px;outline:none;margin-bottom:14px;transition:border-color .2s}
+.tc input:focus,.tc select:focus,.tc textarea:focus{border-color:var(--accent);background:#fff}
+.fl{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.btn{background:var(--accent);color:#fff;border:none;cursor:pointer;font-family:var(--font-mono);font-size:.82rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:12px 28px;border-radius:4px;transition:opacity .2s}
+.btn:hover{opacity:.85}
+.bf{width:100%;padding:14px}
+.rb{background:#f0f4f8;border:2px solid #cfd8dc;border-radius:4px;padding:18px 20px;margin-top:18px;font-family:var(--font-mono);font-size:1rem;color:var(--primary);font-weight:600;min-height:54px;line-height:1.8}
+.rb span{color:var(--accent)}
+.sec{margin-bottom:28px}
+.sc{background:var(--card-bg);border:2px solid var(--border);box-shadow:6px 6px 0 var(--border);border-radius:4px;padding:28px 32px}
+.sl{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.sc h2{font-family:var(--font-mono);font-size:1.08rem;font-weight:700;color:var(--primary);margin-bottom:14px}
+.sc p{font-size:.95rem;color:#374151;line-height:1.85;margin-bottom:12px}
+.sc p:last-child{margin-bottom:0}
+.sc ul,.sc ol{padding-left:20px;margin-bottom:12px}
+.sc li{font-size:.95rem;color:#374151;line-height:1.85;margin-bottom:6px}
+.fi{border-bottom:1.5px solid #e5e7eb;padding:14px 0}
+.fi:last-child{border-bottom:none}
+.fq{font-family:var(--font-mono);font-size:.85rem;font-weight:700;color:var(--primary);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.fq::after{content:'+';color:var(--accent);font-size:1.2rem}
+.fq.open::after{content:'-'}
+.fa{font-size:.93rem;color:#374151;line-height:1.8;margin-top:8px;display:none}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:16px}
+.rl{display:block;background:#f9fafb;border:1.5px solid #d1d5db;border-radius:4px;padding:12px 14px;font-family:var(--font-mono);font-size:.78rem;color:var(--primary);text-decoration:none;font-weight:600;transition:all .2s}
+.rl:hover{border-color:var(--accent);color:var(--accent);background:#fff5f2}
+footer{background:var(--primary);color:#cfd8dc;font-family:var(--font-mono);font-size:.78rem;padding:28px 24px;text-align:center}
+footer a{color:var(--accent);text-decoration:none;margin:0 8px}
+.fln{margin-bottom:10px}
+@media(max-width:600px){.tc{padding:20px 16px}.sc{padding:20px 16px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "JSON Formatter & Validator – Beautify, Minify and Validate JSON Online | DigitalToolVault", "description": "Free online JSON Formatter and Validator. Beautify, minify and validate JSON data with clear error messages. Runs in your browser, so your data stays private.", "url": "https://www.digitaltoolvault.com/json-formatter.html", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "provider": {"@type": "Organization", "name": "DigitalToolVault", "url": "https://www.digitaltoolvault.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What makes JSON invalid?", "acceptedAnswer": {"@type": "Answer", "text": "Common causes are trailing commas, single quotes instead of double quotes, unquoted keys and missing brackets."}}, {"@type": "Question", "name": "Is my JSON uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. The tool runs entirely in your browser and nothing is sent anywhere."}}, {"@type": "Question", "name": "What is the difference between beautify and minify?", "acceptedAnswer": {"@type": "Answer", "text": "Beautify adds indentation and line breaks for readability. Minify removes all unnecessary whitespace."}}, {"@type": "Question", "name": "Is there a size limit?", "acceptedAnswer": {"@type": "Answer", "text": "There is no fixed limit, but very large files depend on your browser memory."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.digitaltoolvault.com/"}, {"@type": "ListItem", "position": 2, "name": "JSON Formatter & Validator", "item": "https://www.digitaltoolvault.com/json-formatter.html"}]}</script>
+</head>
+<body>
+<nav><a class="nav-logo" href="/">Digital<span>Tool</span>Vault</a><a class="nav-back" href="/">&#8592; ALL TOOLS</a></nav>
+<div class="pw">
+<div class="th"><p class="tt">// Free Online Tool</p><h1>JSON Formatter &amp; Validator</h1><p>Paste your JSON to format it with clean indentation, minify it for production or check whether it is valid. Everything runs in your browser, so your data never leaves your device.</p></div>
+<div class="tc">
+<label class="fl">PASTE YOUR JSON</label>
+<textarea id="j" style="min-height:220px;font-family:'JetBrains Mono',monospace;font-size:.85rem" placeholder='{"name":"DigitalToolVault","tools":37}'></textarea>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<button class="btn" onclick="fmt(2)">BEAUTIFY</button><button class="btn" onclick="fmt(0)">MINIFY</button><button class="btn" onclick="cp()">COPY</button><button class="btn" onclick="document.getElementById('j').value='';st('')">CLEAR</button></div>
+<div class="rb" id="out">Paste JSON and choose an action.</div>
+</div>
+<div class="sec"><div class="sc"><p class="sl">// Overview</p><h2>ABOUT THE JSON FORMATTER</h2><p>The JSON Formatter and Validator turns messy or minified JSON into a readable, indented structure and tells you instantly whether your JSON is valid. If something is wrong, such as a missing comma, trailing comma or unquoted key, the tool shows the parser error so you can fix it quickly.</p><p>Developers use JSON every day for APIs, configuration files and data exchange. A formatter makes debugging faster, while minifying removes whitespace to reduce file size. All processing happens locally in your browser, which makes the tool safe for sensitive payloads.</p></div></div>
+<div class="sec"><div class="sc"><p class="sl">// How To Use</p><h2>HOW TO USE THE JSON FORMATTER</h2><ol><li>Paste your JSON into the text box.</li><li>Click Beautify to format it with two-space indentation, or Minify to compress it.</li><li>If the JSON is invalid, read the error message and correct the problem.</li><li>Click Copy to copy the result to your clipboard.</li></ol></div></div>
+<div class="sec"><div class="sc"><p class="sl">// Use Cases</p><h2>USE CASES</h2><ul><li>Debugging API responses and request bodies</li><li>Cleaning up configuration files</li><li>Minifying JSON to save bandwidth</li><li>Checking JSON syntax before deployment</li></ul></div></div>
+<div class="sec"><div class="sc"><p class="sl">// FAQ</p><h2>FREQUENTLY ASKED QUESTIONS</h2><div class="fi"><div class="fq">What makes JSON invalid?</div><div class="fa">Common causes are trailing commas, single quotes instead of double quotes, unquoted keys and missing brackets.</div></div><div class="fi"><div class="fq">Is my JSON uploaded to a server?</div><div class="fa">No. The tool runs entirely in your browser and nothing is sent anywhere.</div></div><div class="fi"><div class="fq">What is the difference between beautify and minify?</div><div class="fa">Beautify adds indentation and line breaks for readability. Minify removes all unnecessary whitespace.</div></div><div class="fi"><div class="fq">Is there a size limit?</div><div class="fa">There is no fixed limit, but very large files depend on your browser memory.</div></div></div></div>
+<div class="sec"><div class="sc"><p class="sl">// Related Tools</p><h2>RELATED TOOLS YOU MAY LIKE</h2><div class="rg"><a class="rl" href="/base64-encoder-decoder.html">Base64 Encoder Decoder</a><a class="rl" href="/word-counter.html">Word Counter</a><a class="rl" href="/text-case-converter.html">Text Case Converter</a><a class="rl" href="/binary-converter.html">Binary Converter</a><a class="rl" href="/password-generator.html">Password Generator</a><a class="rl" href="/qr-generator.html">QR Code Generator</a></div></div></div>
+</div>
+<footer><div class="fln"><a href="/">Home</a><a href="/about.html">About</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a></div>&#169; 2026 DigitalToolVault &#8212; Free online tools, no signup required.</footer>
+<script>
+document.querySelectorAll('.fq').forEach(function(q){q.addEventListener('click',function(){q.classList.toggle('open');var a=q.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';});});
+function st(m,ok){var o=document.getElementById('out');o.textContent=m||'Paste JSON and choose an action.';o.style.color=ok===false?'#b91c1c':'';}
+function fmt(sp){var el=document.getElementById('j');try{var v=JSON.parse(el.value);el.value=JSON.stringify(v,null,sp);st(sp?'Valid JSON. Formatted successfully.':'Valid JSON. Minified successfully.');}catch(e){st('Invalid JSON: '+e.message,false);}}
+function cp(){var el=document.getElementById('j');if(!el.value){return;}el.select();try{navigator.clipboard.writeText(el.value);st('Copied to clipboard.');}catch(e){document.execCommand('copy');st('Copied to clipboard.');}}
+</script>
+</body></html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Base64 Encoder & Decoder – Encode and Decode Base64 Text Online | DigitalToolVault</title>
+<meta name="description" content="Free Base64 Encoder and Decoder. Convert text to Base64 and Base64 back to text instantly with full UTF-8 support. Private, fast and runs in your browser."/>
+<meta name="keywords" content="Base64 encoder, Base64 decoder, Base64 encode online, Base64 decode online, text to Base64, Base64 to text, UTF-8 Base64"/>
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large"/>
+<link rel="canonical" href="https://www.digitaltoolvault.com/base64-encoder-decoder.html"/>
+<meta property="og:title" content="Base64 Encoder & Decoder – Encode and Decode Base64 Text Online | DigitalToolVault"/>
+<meta property="og:description" content="Free Base64 Encoder and Decoder. Convert text to Base64 and Base64 back to text instantly with full UTF-8 support. Private, fast and runs in your browser."/>
+<meta property="og:url" content="https://www.digitaltoolvault.com/base64-encoder-decoder.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://www.digitaltoolvault.com/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Base64 Encoder & Decoder – Encode and Decode Base64 Text Online | DigitalToolVault"/>
+<meta name="twitter:description" content="Free Base64 Encoder and Decoder. Convert text to Base64 and Base64 back to text instantly with full UTF-8 support. Private, fast and runs in your browser."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f9fafb;--card-bg:#ffffff;--primary:#37474f;--accent:#ff5722;--text:#1a1a2e;--muted:#6b7280;--border:#37474f;--font-body:'Inter',sans-serif;--font-mono:'JetBrains Mono',monospace}
+body{font-family:var(--font-body);background:var(--bg);background-image:radial-gradient(#d1d5db 1.5px,transparent 1.5px);background-size:30px 30px;color:var(--text);min-height:100vh}
+nav{position:sticky;top:0;z-index:100;background:var(--primary);padding:0 24px;height:56px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.nav-logo{font-family:var(--font-mono);font-weight:700;font-size:1.1rem;color:#fff;text-decoration:none}
+.nav-logo span{color:var(--accent)}
+.nav-back{font-family:var(--font-mono);font-size:.8rem;color:#cfd8dc;text-decoration:none;letter-spacing:1px}
+.nav-back:hover{color:var(--accent)}
+.pw{max-width:900px;margin:0 auto;padding:0 20px 80px}
+.th{text-align:center;padding:52px 0 36px}
+.tt{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.th h1{font-family:var(--font-mono);font-size:clamp(1.5rem,4vw,2.2rem);font-weight:700;color:var(--primary);margin-bottom:10px;line-height:1.25}
+.th p{font-size:.97rem;color:var(--muted);line-height:1.8;max-width:580px;margin:0 auto}
+.tc{background:var(--card-bg);border:2px solid var(--border);box-shadow:15px 15px 0 var(--border);border-radius:4px;padding:36px 40px;margin-bottom:32px}
+.tc input,.tc select,.tc textarea{width:100%;padding:11px 14px;font-family:var(--font-body);font-size:.93rem;color:var(--text);background:#f9fafb;border:2px solid #d1d5db;border-radius:4px;outline:none;margin-bottom:14px;transition:border-color .2s}
+.tc input:focus,.tc select:focus,.tc textarea:focus{border-color:var(--accent);background:#fff}
+.fl{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.btn{background:var(--accent);color:#fff;border:none;cursor:pointer;font-family:var(--font-mono);font-size:.82rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:12px 28px;border-radius:4px;transition:opacity .2s}
+.btn:hover{opacity:.85}
+.bf{width:100%;padding:14px}
+.rb{background:#f0f4f8;border:2px solid #cfd8dc;border-radius:4px;padding:18px 20px;margin-top:18px;font-family:var(--font-mono);font-size:1rem;color:var(--primary);font-weight:600;min-height:54px;line-height:1.8}
+.rb span{color:var(--accent)}
+.sec{margin-bottom:28px}
+.sc{background:var(--card-bg);border:2px solid var(--border);box-shadow:6px 6px 0 var(--border);border-radius:4px;padding:28px 32px}
+.sl{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.sc h2{font-family:var(--font-mono);font-size:1.08rem;font-weight:700;color:var(--primary);margin-bottom:14px}
+.sc p{font-size:.95rem;color:#374151;line-height:1.85;margin-bottom:12px}
+.sc p:last-child{margin-bottom:0}
+.sc ul,.sc ol{padding-left:20px;margin-bottom:12px}
+.sc li{font-size:.95rem;color:#374151;line-height:1.85;margin-bottom:6px}
+.fi{border-bottom:1.5px solid #e5e7eb;padding:14px 0}
+.fi:last-child{border-bottom:none}
+.fq{font-family:var(--font-mono);font-size:.85rem;font-weight:700;color:var(--primary);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.fq::after{content:'+';color:var(--accent);font-size:1.2rem}
+.fq.open::after{content:'-'}
+.fa{font-size:.93rem;color:#374151;line-height:1.8;margin-top:8px;display:none}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:16px}
+.rl{display:block;background:#f9fafb;border:1.5px solid #d1d5db;border-radius:4px;padding:12px 14px;font-family:var(--font-mono);font-size:.78rem;color:var(--primary);text-decoration:none;font-weight:600;transition:all .2s}
+.rl:hover{border-color:var(--accent);color:var(--accent);background:#fff5f2}
+footer{background:var(--primary);color:#cfd8dc;font-family:var(--font-mono);font-size:.78rem;padding:28px 24px;text-align:center}
+footer a{color:var(--accent);text-decoration:none;margin:0 8px}
+.fln{margin-bottom:10px}
+@media(max-width:600px){.tc{padding:20px 16px}.sc{padding:20px 16px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Base64 Encoder & Decoder – Encode and Decode Base64 Text Online | DigitalToolVault", "description": "Free Base64 Encoder and Decoder. Convert text to Base64 and Base64 back to text instantly with full UTF-8 support. Private, fast and runs in your browser.", "url": "https://www.digitaltoolvault.com/base64-encoder-decoder.html", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "provider": {"@type": "Organization", "name": "DigitalToolVault", "url": "https://www.digitaltoolvault.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Base64 encryption?", "acceptedAnswer": {"@type": "Answer", "text": "No. Base64 is reversible encoding and offers no security."}}, {"@type": "Question", "name": "Why does my decode fail?", "acceptedAnswer": {"@type": "Answer", "text": "The input may contain characters outside the Base64 alphabet or be missing padding."}}, {"@type": "Question", "name": "Does it support Unicode?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Text is converted with UTF-8 before encoding."}}, {"@type": "Question", "name": "Is my data sent to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs locally in your browser."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.digitaltoolvault.com/"}, {"@type": "ListItem", "position": 2, "name": "Base64 Encoder & Decoder", "item": "https://www.digitaltoolvault.com/base64-encoder-decoder.html"}]}</script>
+</head>
+<body>
+<nav><a class="nav-logo" href="/">Digital<span>Tool</span>Vault</a><a class="nav-back" href="/">&#8592; ALL TOOLS</a></nav>
+<div class="pw">
+<div class="th"><p class="tt">// Free Online Tool</p><h1>Base64 Encoder &amp; Decoder</h1><p>Encode any text to Base64 or decode a Base64 string back to readable text. Full UTF-8 support means emojis and non-English characters work correctly.</p></div>
+<div class="tc">
+<label class="fl">INPUT TEXT</label>
+<textarea id="i" style="min-height:140px" placeholder="Type text to encode or paste Base64 to decode"></textarea>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" onclick="enc()">ENCODE</button><button class="btn" onclick="dec()">DECODE</button><button class="btn" onclick="cp()">COPY RESULT</button></div>
+<label class="fl" style="margin-top:18px">RESULT</label>
+<textarea id="o" readonly style="min-height:140px"></textarea>
+<div class="rb" id="out">Choose Encode or Decode.</div>
+</div>
+<div class="sec"><div class="sc"><p class="sl">// Overview</p><h2>ABOUT THE BASE64 ENCODER DECODER</h2><p>Base64 is an encoding scheme that represents binary or text data using only 64 safe ASCII characters. It is widely used to embed data in URLs, emails, JSON payloads, HTML data URIs and HTTP basic authentication headers.</p><p>This tool encodes text to Base64 and decodes it back with proper UTF-8 handling, so accented letters, Hindi text and emojis survive the round trip. Remember that Base64 is encoding, not encryption, so never rely on it to protect secrets.</p></div></div>
+<div class="sec"><div class="sc"><p class="sl">// How To Use</p><h2>HOW TO USE THE BASE64 ENCODER DECODER</h2><ol><li>Type or paste your text into the input box.</li><li>Click Encode to convert it to Base64, or Decode to convert Base64 back to text.</li><li>Read the result in the output box.</li><li>Click Copy Result to copy it.</li></ol></div></div>
+<div class="sec"><div class="sc"><p class="sl">// Use Cases</p><h2>USE CASES</h2><ul><li>Embedding small data in JSON or configuration files</li><li>Decoding Base64 values found in API responses</li><li>Preparing HTTP basic auth header values</li><li>Learning how Base64 works</li></ul></div></div>
+<div class="sec"><div class="sc"><p class="sl">// FAQ</p><h2>FREQUENTLY ASKED QUESTIONS</h2><div class="fi"><div class="fq">Is Base64 encryption?</div><div class="fa">No. Base64 is reversible encoding and offers no security.</div></div><div class="fi"><div class="fq">Why does my decode fail?</div><div class="fa">The input may contain characters outside the Base64 alphabet or be missing padding.</div></div><div class="fi"><div class="fq">Does it support Unicode?</div><div class="fa">Yes. Text is converted with UTF-8 before encoding.</div></div><div class="fi"><div class="fq">Is my data sent to a server?</div><div class="fa">No. Everything runs locally in your browser.</div></div></div></div>
+<div class="sec"><div class="sc"><p class="sl">// Related Tools</p><h2>RELATED TOOLS YOU MAY LIKE</h2><div class="rg"><a class="rl" href="/json-formatter.html">JSON Formatter</a><a class="rl" href="/binary-converter.html">Binary Converter</a><a class="rl" href="/text-case-converter.html">Text Case Converter</a><a class="rl" href="/password-generator.html">Password Generator</a><a class="rl" href="/word-counter.html">Word Counter</a><a class="rl" href="/qr-generator.html">QR Code Generator</a></div></div></div>
+</div>
+<footer><div class="fln"><a href="/">Home</a><a href="/about.html">About</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a></div>&#169; 2026 DigitalToolVault &#8212; Free online tools, no signup required.</footer>
+<script>
+document.querySelectorAll('.fq').forEach(function(q){q.addEventListener('click',function(){q.classList.toggle('open');var a=q.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';});});
+function say(m,bad){var o=document.getElementById('out');o.textContent=m;o.style.color=bad?'#b91c1c':'';}
+function enc(){try{var v=document.getElementById('i').value;document.getElementById('o').value=btoa(unescape(encodeURIComponent(v)));say('Encoded successfully.');}catch(e){say('Could not encode this text.',true);}}
+function dec(){try{var v=document.getElementById('i').value.trim().replace(/\s+/g,'');document.getElementById('o').value=decodeURIComponent(escape(atob(v)));say('Decoded successfully.');}catch(e){say('Invalid Base64 input.',true);}}
+function cp(){var el=document.getElementById('o');if(!el.value){return;}el.select();try{navigator.clipboard.writeText(el.value);}catch(e){document.execCommand('copy');}say('Copied to clipboard.');}
+</script>
+</body></html>

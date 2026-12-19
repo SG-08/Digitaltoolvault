@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>FD Calculator – Fixed Deposit Maturity Amount & Interest Calculator | DigitalToolVault</title>
+<meta name="description" content="Free FD Calculator. Calculate fixed deposit maturity amount and total interest with quarterly, monthly, half-yearly or yearly compounding. Instant, accurate, no signup."/>
+<meta name="keywords" content="FD calculator, fixed deposit calculator, FD maturity calculator, FD interest calculator, bank FD calculator, fixed deposit interest rate, quarterly compounding FD"/>
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large"/>
+<link rel="canonical" href="https://www.digitaltoolvault.com/fd-calculator.html"/>
+<meta property="og:title" content="FD Calculator – Fixed Deposit Maturity Amount & Interest Calculator | DigitalToolVault"/>
+<meta property="og:description" content="Free FD Calculator. Calculate fixed deposit maturity amount and total interest with quarterly, monthly, half-yearly or yearly compounding. Instant, accurate, no signup."/>
+<meta property="og:url" content="https://www.digitaltoolvault.com/fd-calculator.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://www.digitaltoolvault.com/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="FD Calculator – Fixed Deposit Maturity Amount & Interest Calculator | DigitalToolVault"/>
+<meta name="twitter:description" content="Free FD Calculator. Calculate fixed deposit maturity amount and total interest with quarterly, monthly, half-yearly or yearly compounding. Instant, accurate, no signup."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f9fafb;--card-bg:#ffffff;--primary:#37474f;--accent:#ff5722;--text:#1a1a2e;--muted:#6b7280;--border:#37474f;--font-body:'Inter',sans-serif;--font-mono:'JetBrains Mono',monospace}
+body{font-family:var(--font-body);background:var(--bg);background-image:radial-gradient(#d1d5db 1.5px,transparent 1.5px);background-size:30px 30px;color:var(--text);min-height:100vh}
+nav{position:sticky;top:0;z-index:100;background:var(--primary);padding:0 24px;height:56px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.nav-logo{font-family:var(--font-mono);font-weight:700;font-size:1.1rem;color:#fff;text-decoration:none}
+.nav-logo span{color:var(--accent)}
+.nav-back{font-family:var(--font-mono);font-size:.8rem;color:#cfd8dc;text-decoration:none;letter-spacing:1px}
+.nav-back:hover{color:var(--accent)}
+.pw{max-width:900px;margin:0 auto;padding:0 20px 80px}
+.th{text-align:center;padding:52px 0 36px}
+.tt{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.th h1{font-family:var(--font-mono);font-size:clamp(1.5rem,4vw,2.2rem);font-weight:700;color:var(--primary);margin-bottom:10px;line-height:1.25}
+.th p{font-size:.97rem;color:var(--muted);line-height:1.8;max-width:580px;margin:0 auto}
+.tc{background:var(--card-bg);border:2px solid var(--border);box-shadow:15px 15px 0 var(--border);border-radius:4px;padding:36px 40px;margin-bottom:32px}
+.tc input,.tc select,.tc textarea{width:100%;padding:11px 14px;font-family:var(--font-body);font-size:.93rem;color:var(--text);background:#f9fafb;border:2px solid #d1d5db;border-radius:4px;outline:none;margin-bottom:14px;transition:border-color .2s}
+.tc input:focus,.tc select:focus,.tc textarea:focus{border-color:var(--accent);background:#fff}
+.fl{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.btn{background:var(--accent);color:#fff;border:none;cursor:pointer;font-family:var(--font-mono);font-size:.82rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:12px 28px;border-radius:4px;transition:opacity .2s}
+.btn:hover{opacity:.85}
+.bf{width:100%;padding:14px}
+.rb{background:#f0f4f8;border:2px solid #cfd8dc;border-radius:4px;padding:18px 20px;margin-top:18px;font-family:var(--font-mono);font-size:1rem;color:var(--primary);font-weight:600;min-height:54px;line-height:1.8}
+.rb span{color:var(--accent)}
+.sec{margin-bottom:28px}
+.sc{background:var(--card-bg);border:2px solid var(--border);box-shadow:6px 6px 0 var(--border);border-radius:4px;padding:28px 32px}
+.sl{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.sc h2{font-family:var(--font-mono);font-size:1.08rem;font-weight:700;color:var(--primary);margin-bottom:14px}
+.sc p{font-size:.95rem;color:#374151;line-height:1.85;margin-bottom:12px}
+.sc p:last-child{margin-bottom:0}
+.sc ul,.sc ol{padding-left:20px;margin-bottom:12px}
+.sc li{font-size:.95rem;color:#374151;line-height:1.85;margin-bottom:6px}
+.fi{border-bottom:1.5px solid #e5e7eb;padding:14px 0}
+.fi:last-child{border-bottom:none}
+.fq{font-family:var(--font-mono);font-size:.85rem;font-weight:700;color:var(--primary);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.fq::after{content:'+';color:var(--accent);font-size:1.2rem}
+.fq.open::after{content:'-'}
+.fa{font-size:.93rem;color:#374151;line-height:1.8;margin-top:8px;display:none}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:16px}
+.rl{display:block;background:#f9fafb;border:1.5px solid #d1d5db;border-radius:4px;padding:12px 14px;font-family:var(--font-mono);font-size:.78rem;color:var(--primary);text-decoration:none;font-weight:600;transition:all .2s}
+.rl:hover{border-color:var(--accent);color:var(--accent);background:#fff5f2}
+footer{background:var(--primary);color:#cfd8dc;font-family:var(--font-mono);font-size:.78rem;padding:28px 24px;text-align:center}
+footer a{color:var(--accent);text-decoration:none;margin:0 8px}
+.fln{margin-bottom:10px}
+@media(max-width:600px){.tc{padding:20px 16px}.sc{padding:20px 16px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "FD Calculator – Fixed Deposit Maturity Amount & Interest Calculator | DigitalToolVault", "description": "Free FD Calculator. Calculate fixed deposit maturity amount and total interest with quarterly, monthly, half-yearly or yearly compounding. Instant, accurate, no signup.", "url": "https://www.digitaltoolvault.com/fd-calculator.html", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "provider": {"@type": "Organization", "name": "DigitalToolVault", "url": "https://www.digitaltoolvault.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is FD maturity amount calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Maturity amount = P &times; (1 + r/n)^(n&times;t). Most banks compound quarterly, so n = 4."}}, {"@type": "Question", "name": "Is FD interest taxable?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. FD interest is added to your income and taxed as per your slab. Banks may deduct TDS when interest crosses the annual limit."}}, {"@type": "Question", "name": "Which compounding gives the highest return?", "acceptedAnswer": {"@type": "Answer", "text": "More frequent compounding gives slightly higher returns. Monthly beats quarterly, which beats yearly, for the same rate."}}, {"@type": "Question", "name": "Is this calculator accurate for my bank?", "acceptedAnswer": {"@type": "Answer", "text": "It gives a close estimate. Your bank's exact figure may differ slightly due to rounding or day-count rules."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.digitaltoolvault.com/"}, {"@type": "ListItem", "position": 2, "name": "FD Calculator", "item": "https://www.digitaltoolvault.com/fd-calculator.html"}]}</script>
+</head>
+<body>
+<nav><a class="nav-logo" href="/">Digital<span>Tool</span>Vault</a><a class="nav-back" href="/">&#8592; ALL TOOLS</a></nav>
+<div class="pw">
+<div class="th"><p class="tt">// Free Online Tool</p><h1>FD Calculator</h1><p>Find out exactly how much your fixed deposit will be worth at maturity. Enter the amount, interest rate and tenure to see maturity value and interest earned instantly.</p></div>
+<div class="tc">
+<label class="fl">DEPOSIT AMOUNT (&#8377;)</label><input id="p" type="number" value="100000" min="0"/>
+<label class="fl">INTEREST RATE (% P.A.)</label><input id="r" type="number" value="7" step="0.01" min="0"/>
+<label class="fl">TENURE (YEARS)</label><input id="t" type="number" value="5" step="0.25" min="0"/>
+<label class="fl">COMPOUNDING FREQUENCY</label><select id="n"><option value="4" selected>Quarterly (most Indian banks)</option><option value="12">Monthly</option><option value="2">Half-yearly</option><option value="1">Yearly</option></select>
+<button class="btn bf" onclick="calc()">CALCULATE MATURITY</button>
+<div class="rb" id="out">Enter details and press calculate.</div>
+</div>
+<div class="sec"><div class="sc"><p class="sl">// Overview</p><h2>ABOUT THE FD CALCULATOR</h2><p>The FD Calculator estimates the maturity value of a fixed deposit using the compound interest formula A = P &times; (1 + r/n)<sup>nt</sup>, where P is the deposit, r the annual interest rate, n the number of compounding periods per year and t the tenure in years. Most banks in India compound FD interest quarterly, which is why quarterly is the default option here.</p><p>A fixed deposit gives guaranteed returns, making it popular with senior citizens, conservative investors and anyone saving for a short-term goal. Comparing the maturity amount across different rates and tenures helps you pick the best deposit before you invest. Remember that FD interest is taxable as per your income tax slab, and banks may deduct TDS above the prescribed limit.</p></div></div>
+<div class="sec"><div class="sc"><p class="sl">// How To Use</p><h2>HOW TO USE THE FD CALCULATOR</h2><ol><li>Enter your deposit amount in rupees.</li><li>Enter the annual interest rate offered by your bank.</li><li>Enter the tenure in years (use decimals such as 1.5 for 18 months).</li><li>Choose the compounding frequency and press Calculate.</li></ol></div></div>
+<div class="sec"><div class="sc"><p class="sl">// Use Cases</p><h2>USE CASES</h2><ul><li>Comparing FD rates between different banks and tenures</li><li>Planning short-term goals such as a vacation or down payment</li><li>Estimating retirement income from senior citizen FDs</li><li>Checking the effect of quarterly versus yearly compounding</li></ul></div></div>
+<div class="sec"><div class="sc"><p class="sl">// FAQ</p><h2>FREQUENTLY ASKED QUESTIONS</h2><div class="fi"><div class="fq">How is FD maturity amount calculated?</div><div class="fa">Maturity amount = P &times; (1 + r/n)^(n&times;t). Most banks compound quarterly, so n = 4.</div></div><div class="fi"><div class="fq">Is FD interest taxable?</div><div class="fa">Yes. FD interest is added to your income and taxed as per your slab. Banks may deduct TDS when interest crosses the annual limit.</div></div><div class="fi"><div class="fq">Which compounding gives the highest return?</div><div class="fa">More frequent compounding gives slightly higher returns. Monthly beats quarterly, which beats yearly, for the same rate.</div></div><div class="fi"><div class="fq">Is this calculator accurate for my bank?</div><div class="fa">It gives a close estimate. Your bank&#39;s exact figure may differ slightly due to rounding or day-count rules.</div></div></div></div>
+<div class="sec"><div class="sc"><p class="sl">// Related Tools</p><h2>RELATED TOOLS YOU MAY LIKE</h2><div class="rg"><a class="rl" href="/rd-calculator.html">RD Calculator</a><a class="rl" href="/compound-interest-calculator.html">Compound Interest Calculator</a><a class="rl" href="/simple-interest-calculator.html">Simple Interest Calculator</a><a class="rl" href="/ppf-calculator.html">PPF Calculator</a><a class="rl" href="/sip-calculator.html">SIP Calculator</a><a class="rl" href="/inflation-calculator.html">Inflation Calculator</a></div></div></div>
+</div>
+<footer><div class="fln"><a href="/">Home</a><a href="/about.html">About</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a></div>&#169; 2026 DigitalToolVault &#8212; Free online tools, no signup required.</footer>
+<script>
+document.querySelectorAll('.fq').forEach(function(q){q.addEventListener('click',function(){q.classList.toggle('open');var a=q.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';});});
+function inr(n){return Number(n).toLocaleString('en-IN',{maximumFractionDigits:2,minimumFractionDigits:2});}
+function calc(){var P=+document.getElementById('p').value,r=+document.getElementById('r').value/100,t=+document.getElementById('t').value,n=+document.getElementById('n').value;
+if(!(P>0)||!(t>0)||r<0){document.getElementById('out').textContent='Please enter valid positive values.';return;}
+var A=P*Math.pow(1+r/n,n*t),I=A-P;
+document.getElementById('out').innerHTML='Maturity Amount: <span>&#8377;'+inr(A)+'</span><br>Total Interest: <span>&#8377;'+inr(I)+'</span><br>Principal: <span>&#8377;'+inr(P)+'</span>';}
+calc();
+</script>
+</body></html>

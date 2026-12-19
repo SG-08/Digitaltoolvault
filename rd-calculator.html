@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>RD Calculator – Recurring Deposit Maturity Amount Calculator | DigitalToolVault</title>
+<meta name="description" content="Free RD Calculator. Calculate recurring deposit maturity amount and interest earned from your monthly instalment, interest rate and tenure. Fast and no signup."/>
+<meta name="keywords" content="RD calculator, recurring deposit calculator, RD maturity calculator, RD interest calculator, post office RD calculator, monthly deposit calculator"/>
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large"/>
+<link rel="canonical" href="https://www.digitaltoolvault.com/rd-calculator.html"/>
+<meta property="og:title" content="RD Calculator – Recurring Deposit Maturity Amount Calculator | DigitalToolVault"/>
+<meta property="og:description" content="Free RD Calculator. Calculate recurring deposit maturity amount and interest earned from your monthly instalment, interest rate and tenure. Fast and no signup."/>
+<meta property="og:url" content="https://www.digitaltoolvault.com/rd-calculator.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://www.digitaltoolvault.com/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="RD Calculator – Recurring Deposit Maturity Amount Calculator | DigitalToolVault"/>
+<meta name="twitter:description" content="Free RD Calculator. Calculate recurring deposit maturity amount and interest earned from your monthly instalment, interest rate and tenure. Fast and no signup."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f9fafb;--card-bg:#ffffff;--primary:#37474f;--accent:#ff5722;--text:#1a1a2e;--muted:#6b7280;--border:#37474f;--font-body:'Inter',sans-serif;--font-mono:'JetBrains Mono',monospace}
+body{font-family:var(--font-body);background:var(--bg);background-image:radial-gradient(#d1d5db 1.5px,transparent 1.5px);background-size:30px 30px;color:var(--text);min-height:100vh}
+nav{position:sticky;top:0;z-index:100;background:var(--primary);padding:0 24px;height:56px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.nav-logo{font-family:var(--font-mono);font-weight:700;font-size:1.1rem;color:#fff;text-decoration:none}
+.nav-logo span{color:var(--accent)}
+.nav-back{font-family:var(--font-mono);font-size:.8rem;color:#cfd8dc;text-decoration:none;letter-spacing:1px}
+.nav-back:hover{color:var(--accent)}
+.pw{max-width:900px;margin:0 auto;padding:0 20px 80px}
+.th{text-align:center;padding:52px 0 36px}
+.tt{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.th h1{font-family:var(--font-mono);font-size:clamp(1.5rem,4vw,2.2rem);font-weight:700;color:var(--primary);margin-bottom:10px;line-height:1.25}
+.th p{font-size:.97rem;color:var(--muted);line-height:1.8;max-width:580px;margin:0 auto}
+.tc{background:var(--card-bg);border:2px solid var(--border);box-shadow:15px 15px 0 var(--border);border-radius:4px;padding:36px 40px;margin-bottom:32px}
+.tc input,.tc select,.tc textarea{width:100%;padding:11px 14px;font-family:var(--font-body);font-size:.93rem;color:var(--text);background:#f9fafb;border:2px solid #d1d5db;border-radius:4px;outline:none;margin-bottom:14px;transition:border-color .2s}
+.tc input:focus,.tc select:focus,.tc textarea:focus{border-color:var(--accent);background:#fff}
+.fl{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.btn{background:var(--accent);color:#fff;border:none;cursor:pointer;font-family:var(--font-mono);font-size:.82rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:12px 28px;border-radius:4px;transition:opacity .2s}
+.btn:hover{opacity:.85}
+.bf{width:100%;padding:14px}
+.rb{background:#f0f4f8;border:2px solid #cfd8dc;border-radius:4px;padding:18px 20px;margin-top:18px;font-family:var(--font-mono);font-size:1rem;color:var(--primary);font-weight:600;min-height:54px;line-height:1.8}
+.rb span{color:var(--accent)}
+.sec{margin-bottom:28px}
+.sc{background:var(--card-bg);border:2px solid var(--border);box-shadow:6px 6px 0 var(--border);border-radius:4px;padding:28px 32px}
+.sl{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.sc h2{font-family:var(--font-mono);font-size:1.08rem;font-weight:700;color:var(--primary);margin-bottom:14px}
+.sc p{font-size:.95rem;color:#374151;line-height:1.85;margin-bottom:12px}
+.sc p:last-child{margin-bottom:0}
+.sc ul,.sc ol{padding-left:20px;margin-bottom:12px}
+.sc li{font-size:.95rem;color:#374151;line-height:1.85;margin-bottom:6px}
+.fi{border-bottom:1.5px solid #e5e7eb;padding:14px 0}
+.fi:last-child{border-bottom:none}
+.fq{font-family:var(--font-mono);font-size:.85rem;font-weight:700;color:var(--primary);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.fq::after{content:'+';color:var(--accent);font-size:1.2rem}
+.fq.open::after{content:'-'}
+.fa{font-size:.93rem;color:#374151;line-height:1.8;margin-top:8px;display:none}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:16px}
+.rl{display:block;background:#f9fafb;border:1.5px solid #d1d5db;border-radius:4px;padding:12px 14px;font-family:var(--font-mono);font-size:.78rem;color:var(--primary);text-decoration:none;font-weight:600;transition:all .2s}
+.rl:hover{border-color:var(--accent);color:var(--accent);background:#fff5f2}
+footer{background:var(--primary);color:#cfd8dc;font-family:var(--font-mono);font-size:.78rem;padding:28px 24px;text-align:center}
+footer a{color:var(--accent);text-decoration:none;margin:0 8px}
+.fln{margin-bottom:10px}
+@media(max-width:600px){.tc{padding:20px 16px}.sc{padding:20px 16px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "RD Calculator – Recurring Deposit Maturity Amount Calculator | DigitalToolVault", "description": "Free RD Calculator. Calculate recurring deposit maturity amount and interest earned from your monthly instalment, interest rate and tenure. Fast and no signup.", "url": "https://www.digitaltoolvault.com/rd-calculator.html", "applicationCategory": "UtilityApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "provider": {"@type": "Organization", "name": "DigitalToolVault", "url": "https://www.digitaltoolvault.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is RD interest calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Each monthly instalment earns interest for its own remaining period, compounded quarterly, and all instalments are summed."}}, {"@type": "Question", "name": "What happens if I miss an RD instalment?", "acceptedAnswer": {"@type": "Answer", "text": "Banks usually charge a small penalty for late deposits. Check your bank's rules."}}, {"@type": "Question", "name": "Is RD better than FD?", "acceptedAnswer": {"@type": "Answer", "text": "An RD suits regular monthly savers, while an FD suits a lump sum. Rates are often similar."}}, {"@type": "Question", "name": "Can I close an RD early?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but banks usually apply a lower interest rate on premature closure."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.digitaltoolvault.com/"}, {"@type": "ListItem", "position": 2, "name": "RD Calculator", "item": "https://www.digitaltoolvault.com/rd-calculator.html"}]}</script>
+</head>
+<body>
+<nav><a class="nav-logo" href="/">Digital<span>Tool</span>Vault</a><a class="nav-back" href="/">&#8592; ALL TOOLS</a></nav>
+<div class="pw">
+<div class="th"><p class="tt">// Free Online Tool</p><h1>RD Calculator</h1><p>Plan your monthly savings with confidence. Enter your monthly deposit, interest rate and number of months to see the maturity amount of your recurring deposit.</p></div>
+<div class="tc">
+<label class="fl">MONTHLY DEPOSIT (&#8377;)</label><input id="p" type="number" value="5000" min="0"/>
+<label class="fl">INTEREST RATE (% P.A.)</label><input id="r" type="number" value="6.5" step="0.01" min="0"/>
+<label class="fl">TENURE (MONTHS)</label><input id="m" type="number" value="36" min="1" step="1"/>
+<button class="btn bf" onclick="calc()">CALCULATE MATURITY</button>
+<div class="rb" id="out">Enter details and press calculate.</div>
+</div>
+<div class="sec"><div class="sc"><p class="sl">// Overview</p><h2>ABOUT THE RD CALCULATOR</h2><p>The RD Calculator shows what a recurring deposit will be worth at maturity. In a recurring deposit you invest a fixed amount every month for a chosen tenure and earn interest that is compounded quarterly, the method used by most banks and post offices in India.</p><p>RDs are ideal for building a savings habit without a large lump sum. Because every instalment earns interest for a different length of time, the calculator works out each deposit separately and adds them up to give you a reliable maturity estimate.</p></div></div>
+<div class="sec"><div class="sc"><p class="sl">// How To Use</p><h2>HOW TO USE THE RD CALCULATOR</h2><ol><li>Enter the amount you will deposit every month.</li><li>Enter the annual interest rate.</li><li>Enter the tenure in months, for example 36 for three years.</li><li>Press Calculate to see maturity amount, total deposited and interest earned.</li></ol></div></div>
+<div class="sec"><div class="sc"><p class="sl">// Use Cases</p><h2>USE CASES</h2><ul><li>Saving monthly for a gadget, trip or festival expense</li><li>Building an emergency fund with disciplined deposits</li><li>Comparing RD returns with SIP or PPF</li><li>Teaching children the value of regular saving</li></ul></div></div>
+<div class="sec"><div class="sc"><p class="sl">// FAQ</p><h2>FREQUENTLY ASKED QUESTIONS</h2><div class="fi"><div class="fq">How is RD interest calculated?</div><div class="fa">Each monthly instalment earns interest for its own remaining period, compounded quarterly, and all instalments are summed.</div></div><div class="fi"><div class="fq">What happens if I miss an RD instalment?</div><div class="fa">Banks usually charge a small penalty for late deposits. Check your bank&#39;s rules.</div></div><div class="fi"><div class="fq">Is RD better than FD?</div><div class="fa">An RD suits regular monthly savers, while an FD suits a lump sum. Rates are often similar.</div></div><div class="fi"><div class="fq">Can I close an RD early?</div><div class="fa">Yes, but banks usually apply a lower interest rate on premature closure.</div></div></div></div>
+<div class="sec"><div class="sc"><p class="sl">// Related Tools</p><h2>RELATED TOOLS YOU MAY LIKE</h2><div class="rg"><a class="rl" href="/fd-calculator.html">FD Calculator</a><a class="rl" href="/sip-calculator.html">SIP Calculator</a><a class="rl" href="/ppf-calculator.html">PPF Calculator</a><a class="rl" href="/compound-interest-calculator.html">Compound Interest Calculator</a><a class="rl" href="/simple-interest-calculator.html">Simple Interest Calculator</a><a class="rl" href="/emi-calculator.html">EMI Calculator</a></div></div></div>
+</div>
+<footer><div class="fln"><a href="/">Home</a><a href="/about.html">About</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a></div>&#169; 2026 DigitalToolVault &#8212; Free online tools, no signup required.</footer>
+<script>
+document.querySelectorAll('.fq').forEach(function(q){q.addEventListener('click',function(){q.classList.toggle('open');var a=q.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';});});
+function inr(n){return Number(n).toLocaleString('en-IN',{maximumFractionDigits:2,minimumFractionDigits:2});}
+function calc(){var P=+document.getElementById('p').value,r=+document.getElementById('r').value/100,m=Math.floor(+document.getElementById('m').value);
+if(!(P>0)||!(m>0)||r<0){document.getElementById('out').textContent='Please enter valid positive values.';return;}
+var A=0,i;for(i=1;i<=m;i++){A+=P*Math.pow(1+r/4,4*(m-i+1)/12);}
+var D=P*m;
+document.getElementById('out').innerHTML='Maturity Amount: <span>&#8377;'+inr(A)+'</span><br>Total Deposited: <span>&#8377;'+inr(D)+'</span><br>Interest Earned: <span>&#8377;'+inr(A-D)+'</span>';}
+calc();
+</script>
+</body></html>
